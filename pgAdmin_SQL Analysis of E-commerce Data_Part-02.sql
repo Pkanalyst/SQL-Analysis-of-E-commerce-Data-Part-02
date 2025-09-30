@@ -1,4 +1,4 @@
-Deeper Business Questions 🕵️
+                                      Deeper Business Questions 🕵️
 											
 •   'Seasonal Sales Analysis: Identify the months or seasons with the highest order volume and revenue.' 
     'Also, determine if there's a specific product category that performs significantly better during these periods.'
